@@ -11,4 +11,21 @@ This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
 
 ### 발표 목록
 
-- [[Crypto 기초]]
+- 기초 crypto
+  - [[Crypto 기초]]
+  - [[ECDSA / EdDSA 서명]]
+  - [[Secure MPC / Threshold Signature 개념]]
+  - [[Shamir]]
+- Threshold ECDSA
+  - [[ECDSA가 MPC 구현이 더 어려운 이유]]
+  - [[Paillier + MtA]]
+    - [[GG18 / GG20]]
+    - [[CMP / CGGMP]]
+  - 2 party
+    - [[Lindell 2017 등]]
+    - [[DKLS]]
+- Threshold EdDSA
+  - [[고전 shnorr TSS]]
+  - [[FROST]]
+- 구현 읽기
+  - 
