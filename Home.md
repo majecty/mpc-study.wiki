@@ -1,5 +1,8 @@
-Welcome to the mcp-study wiki!
-
+수학 작성 예시
 
 This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
 
+
+
+모임 목록
+- [[모임/1]]
