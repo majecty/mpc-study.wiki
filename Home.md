@@ -13,6 +13,7 @@ This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
 
 - 기초 crypto
   - [[Crypto 기초]]
+  - [[eliptic curve]]
   - [[ECDSA 서명]]
   - [[EdDSA 서명]]
   - [[Secure MPC / Threshold Signature 개념]]
