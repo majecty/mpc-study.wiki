@@ -51,6 +51,14 @@ $y^2 = x^3 + ax + b$ 형태의 그래프
     1. Alice는 이렇게 계산 $S = a \cdot B = a \cdot b \cdot G$
     2. Bob은 이렇게 계산 $S = b \cdot A = b \cdot a \cdot G$
 
+### ECDH 쓰는 곳
+
+1. HTTPS
+2. SSH
+3. Wireguard VPN
+4. NordVPN
+5. Tailscale
+
 ### reference
 
 https://masteringethereum.xyz/chapter_4.html
