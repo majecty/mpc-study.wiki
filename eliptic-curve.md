@@ -37,6 +37,19 @@ $y^2 = x^3 + ax + b$ 형태의 그래프
 04 + x-coordinate (32 bytes / 64 hex) + y-coordinate (32 bytes / 64 hex)
 ```
 
+### 알면 좋은 것: ECDH(Elliptic Curve Diffie-Hellman 키교환)
+
+인터넷으로 연결된 Alice와 Bob이 서로 통신에 사용할 대칭키를 생성하는 방법.
+
+1. Alice와 Bob이 서로 키생성
+    1. Alice의 비밀키: $a$
+    2. Alice의 공개키: $A = a \cdot G$
+    3. Bob의 비밀키: $b$
+    4. Bob의 공개키: $B = b \cdot G$
+2. Bob과 Alice가 서로 공개키를 교환(도청 당해도 됨)
+3. 공유 비밀 계산
+    1. Alice는 이렇게 계산 $S = a \cdot B = a \cdot b \cdot G$
+    2. Bob은 이렇게 계산 $S = b \cdot A = b \cdot a \cdot G$
 
 ### reference
 
