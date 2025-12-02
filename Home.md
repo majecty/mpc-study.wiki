@@ -14,10 +14,9 @@ This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
 - 기초 crypto
   - [[Crypto 기초]]
   - [[eliptic curve]] - 주형
-  - [[ECDSA 서명]]
-  - [[EdDSA 서명]]
+  - [[ECDSA 서명 / EdDSA 서명]] - 영찬
   - [[Secure MPC / Threshold Signature 개념]] - 회문
-  - [[Shamir Secret Sharing]]
+  - [[Shamir Secret Sharing]] - 창영
 - Threshold ECDSA
   - [[ECDSA가 MPC 구현이 더 어려운 이유]]
   - [[Paillier + MtA]]
