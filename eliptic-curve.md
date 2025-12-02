@@ -54,10 +54,17 @@ $y^2 = x^3 + ax + b$ 형태의 그래프
 ### ECDH 쓰는 곳
 
 1. HTTPS
+    >    -  If the negotiated key exchange algorithm is one of (RSA, DHE_RSA,
+      DH_RSA, RSA_PSK, ECDH_RSA, ECDHE_RSA), ...    
+    https://datatracker.ietf.org/doc/html/rfc5246#section-7.4.1.4.1
 2. SSH
+    > Secure Shell (SSH) [[RFC4251](https://datatracker.ietf.org/doc/html/rfc4251)] is a secure remote login protocol. The key exchange protocol described in [[RFC4253](https://datatracker.ietf.org/doc/html/rfc4253)] supports an extensible set of methods. [[RFC5656](https://datatracker.ietf.org/doc/html/rfc5656)] defines how elliptic curves are integrated into this extensible SSH framework, and this document reuses the Elliptic Curve Diffie-Hellman (ECDH) key exchange protocol messages defined in Section [7.1](https://www.rfc-editor.org/rfc/rfc5656#section-7.1) ([ECDH Message Numbers](https://www.rfc-editor.org/rfc/rfc5656#section-7.1)) of [[RFC5656](https://datatracker.ietf.org/doc/html/rfc5656)].
+    https://datatracker.ietf.org/doc/html/rfc8731
 3. Wireguard VPN
-4. NordVPN
-5. Tailscale
+    > WireGuard rests upon peers exchanging static public keys with each other a priori, as their static identities. The
+secrecy of all data sent relies on the security of the Curve25519 ECDH function
+    https://www.wireguard.com/papers/wireguard.pdf
+4. Tailscale
 
 ### reference
 
