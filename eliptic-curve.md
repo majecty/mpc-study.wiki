@@ -30,8 +30,12 @@ $y^2 = x^3 + ax + b$ 형태의 그래프
 - 특별한 Generation point 점을 기준으로 G * private key = public key
 
 
+### Ethereum의 public key
 
 
+```
+04 + x-coordinate (32 bytes / 64 hex) + y-coordinate (32 bytes / 64 hex)
+```
 
 
 ### reference
