@@ -19,14 +19,14 @@ This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
   - [[Shamir Secret Sharing]] - 창영
 - Threshold ECDSA
   - [[ECDSA가 MPC 구현이 더 어려운 이유]]
-  - [[Paillier + MtA]]
-    - [[GG18 / GG20]]
-    - [[CMP / CGGMP]]
+  - Paillier + MtA
+    - [[GG18 / GG20]] - MPC TSS 유행의 시작(?)
+    - [[CMP / CGGMP]] - GG18 개선
   - 2 party
-    - [[Lindell 2017]]
+    - [[Lindell 2017]] - 2명만 해서 가벼움
 - Threshold EdDSA
   - [[고전 shnorr TSS]]
-  - [[FROST]]
+  - [[FROST]] - EdDSA
 - 구현 읽기
   - zengo tss
   - ibm tss
