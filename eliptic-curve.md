@@ -66,6 +66,26 @@ secrecy of all data sent relies on the security of the Curve25519 ECDH function
     https://www.wireguard.com/papers/wireguard.pdf
 4. Tailscale
 
+### TLS 
+
+- 이전에 설명한 방법(RSA 키교환)
+  - client가 랜덤한 암호키 생성
+  - client가 server의 공개키로 암호화하여 서버에 전송
+  - server가 비밀키로 복호화한 뒤 client가 준 키를 암호화에 사용
+
+- diffie hellman 사용한 방법(ECDHE)
+  - client가 서버에 키 교환 요청
+  - server가 자신의 통신용 공개키 생성후 client에 전달(메시지에 대한 서명도 사용)
+  - client가 서버의 서명 검증후 자신의 통신용 공개키 전달
+  - client / server 가 각자 자신의 통신용 비밀키와 전달받은 공개키를 곱해서 통신용 키 생성
+
+- ECDHE 가 더 좋은 점
+  - RSA 키교환은 추후에 서버의 개인키가 탈취당하면 과거의 모든 통신 내역이 복호화 가능
+  - ECDHE는 통신마다 매번 새로운 통신용 키를 만들기 때문에 과거의 통신 내역이 복호화되지 않음.
+
+- ECDHE 다음은? 양자컴퓨터가 계산하기 어려운 방법 고민 중이라고 함(lattice?)
+
+
 ### reference
 
 https://masteringethereum.xyz/chapter_4.html
