@@ -6,6 +6,7 @@
   -> crypto 에서 쓰는 elliptic curve는 전부 유한한 정수들 집합 안에서만 정의하네요. 그 이유는 찾아봤는데 쉬운 설명을 찾지 못했어요.
 3. 그래프에서 HKDF 가 뭐하는 건가.
   -> `The shared secret is uniformly distributed on a subset of [ 0 , p ) {\displaystyle [0,p)} of size ( n + 1 ) / 2 {\displaystyle (n+1)/2}. For this reason, the secret should not be used directly as a symmetric key, but it can be used as entropy for a key derivation function. ` 바로 키를 쓰면 안되어서 kdf 를 사용.
+4. interactive하다는 것의 의미? 왜 interactive한가.
 
 
 ### Elliptic Curve
