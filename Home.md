@@ -20,7 +20,7 @@ This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
 - Threshold ECDSA
   - [[ECDSA가 MPC 구현이 더 어려운 이유]]
   - Paillier + MtA
-    - [[GG18 / GG20]] - MPC TSS 유행의 시작(?)
+    - [[GG18 / GG20]] - MPC TSS 유행의 시작(?) - 회문
     - [[CMP / CGGMP]] - GG18 개선
   - 2 party
     - [[Lindell 2017]] - 주형 - 2명만 해서 가벼움
