@@ -39,3 +39,6 @@ https://medium.com/@palindrom615/society-and-group-oriented-cryptography-a-new-c
 
 
 Shoup, V. (2000, May). Practical threshold signatures. In International conference on the theory and applications of cryptographic techniques (pp. 207-220). Berlin, Heidelberg: Springer Berlin Heidelberg.
+
+- k out of l threshold signature scheme = l 명 중 k 명이 동의할 경우 사이닝이 가능 
+  (multi sig는 단순히 서명이 여러 개 있는 것이고, threshold signature는 그룹이 하나의 동일한 키로 서명하는 것이기 때문에 다름)
