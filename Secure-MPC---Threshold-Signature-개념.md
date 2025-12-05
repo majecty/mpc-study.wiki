@@ -40,5 +40,11 @@ https://medium.com/@palindrom615/society-and-group-oriented-cryptography-a-new-c
 
 Shoup, V. (2000, May). Practical threshold signatures. In International conference on the theory and applications of cryptographic techniques (pp. 207-220). Berlin, Heidelberg: Springer Berlin Heidelberg.
 
+- 실용적으로 의미 있는 거의 첫 번째 threshold signature scheme
 - k out of l threshold signature scheme = l 명 중 k 명이 동의할 경우 사이닝이 가능 
   (multi sig는 단순히 서명이 여러 개 있는 것이고, threshold signature는 그룹이 하나의 동일한 키로 서명하는 것이기 때문에 다름)
+- t는 배신자. 프라이빗 키 중 t개는 적의 손에 들어간다는 것을 의미.
+- 전제는 $k >= t + 1$ , $l - t >= k$
+- protocol 1에서는 $k = t+1$ 일 때, 즉 1 명의 정직한 구성원이 사인을 해야지만 사이닝이 가능한 경우를 다룸
+- protocol 2에서는 $k >= t + 1$ 일 때, 즉 $k - t$ 명의 정직한 구성원이 사인을 해야만 함 ( $(k, t)$ 의 dual parameter)
+  - 이건 이 논문이 최초라고 함
