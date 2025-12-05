@@ -1,5 +1,7 @@
 Desmedt, Y. (1987, August). Society and group oriented cryptography: A new concept. In conference on the theory and application of cryptographic techniques (pp. 120-127). Berlin, Heidelberg: Springer Berlin Heidelberg.
 
+https://medium.com/@palindrom615/society-and-group-oriented-cryptography-a-new-concept-62aa3ac249d8
+
 - **문제의식**  
   - 기존 암호는 “개인 ↔ 개인” 통신만 가정.  
   - 현실에는 “여러 사람이 동시에 송신자이자 수신자”인 **그룹 통신**이 많음.  
