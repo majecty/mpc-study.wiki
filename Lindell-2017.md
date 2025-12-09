@@ -29,13 +29,15 @@ TSS 만드는 법:
 
 ### ECDSA signing
 
-1. Choose a random  
+1. Choose a random
    $k \leftarrow \mathbb{Z}_q$
-2. Compute  
+2. Compute
    $R = k \cdot G$
-3. Compute  
+3. Compute
    $r = r_x \bmod q$ where $R = (r_x, r_y)$
-4. Compute  
+4. Compute
    $s = k^{-1} \cdot (H(m) + r \cdot x) \pmod{q}$
-5. Output  
+5. Output
    $(r, s)$
+
+TSS 만드는 법
