@@ -48,7 +48,16 @@ TSS 만드는 법:
 1. $k = k_1 + k_2$
 2. $k_1' + k_2' = k^{-1}$ 에서 $k_1'$, $k_2'$ 를 구하기 어려움
 
-TSS 만드는 법
+### Paillier encryption(그리고 homomorphic encryption)
+
+homomorphic encryption
+
+> Homomorphic encryption is a form of [encryption](https://en.wikipedia.org/wiki/Encryption) that allows computations to be performed on encrypted data without first having to decrypt it.
+
+예) $P_1$ 이 비밀 정보를 encryption함. $P_2$가 그 비밀 정보에 3을 곱함. $P_1$은 3이 곱해진 비밀 정보를 복호화 가능
+
+
+### ECDSA TSS 만드는 법
 
 1. 키 생성: $x = x_1 \cdot x_2 \pmod{q}$ 디피 헬만 사욤.
     1. $P_1$의 $Enc_{pk}(x_1)$ 을 $P_2$에게 보냄.
