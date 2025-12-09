@@ -55,3 +55,4 @@ TSS 만드는 법
 2. $k = k_1 \cdot k_2 \pmod{q}$
 3. Diffie Hellman 으로 $R = k_1 \cdot k_2 \cdot G$에 대해서 서로 정보 공유.
 4. $P_2$가 $Enc_{pk}(k_2^{-1} \cdot H(m) + k_2^{-1} \cdot r \cdot x_2 \cdot x_1)$ 계산
+5. $P_1$이 $k_2^{-1} \cdot H(m) + k_2^{-1} \cdot r \cdot x_2 \cdot x_1$를 얻어서 여기에 $k_1^{-1}$ 을 곱하면 $s$가 나옴
