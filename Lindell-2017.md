@@ -9,8 +9,6 @@ https://www.youtube.com/watch?v=pwc_Ork-1aA
 
 ### EC-Schnorr의 TSS 는 쉽다.
 
-### EC-Schnorr Signing
-
 1. Choose a random
    $k \leftarrow \mathbb{Z}_q$
 2. Compute
@@ -21,3 +19,10 @@ https://www.youtube.com/watch?v=pwc_Ork-1aA
    $s = k - x \cdot e \pmod{q}$
 5. Output
    $(s, e)$
+
+TSS 만드는 법:
+1. $x = x_1 + x_2$
+2. $k = k_1 + k_2$
+3. $s_1 = k_1 - x_1 \cdot e$
+4. $s_2 = k_2 - x_2 \cdot e$
+5. $s = s_1 + s_2$
