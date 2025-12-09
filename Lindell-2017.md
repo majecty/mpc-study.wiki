@@ -26,3 +26,16 @@ TSS 만드는 법:
 3. $s_1 = k_1 - x_1 \cdot e$
 4. $s_2 = k_2 - x_2 \cdot e$
 5. $s = s_1 + s_2$
+
+### ECDSA signing
+
+1. Choose a random  
+   $k \leftarrow \mathbb{Z}_q$
+2. Compute  
+   $R = k \cdot G$
+3. Compute  
+   $r = r_x \bmod q$ where $R = (r_x, r_y)$
+4. Compute  
+   $s = k^{-1} \cdot (H(m) + r \cdot x) \pmod{q}$
+5. Output  
+   $(r, s)$
