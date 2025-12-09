@@ -27,6 +27,9 @@ TSS 만드는 법:
 4. $s_2 = k_2 - x_2 \cdot e$
 5. $s = s_1 + s_2$
 
+참고) 
+> In the case of malicious adversaries, some zero knowledge proofs are needed to ensure that R is uniformly distributed, but these are highly efficient proofs of knowledge of discrete log
+
 ### ECDSA signing
 
 1. Choose a random
