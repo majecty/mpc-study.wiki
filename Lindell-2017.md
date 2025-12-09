@@ -68,7 +68,6 @@ $Enc_{pk}(a) \cdot Enc_{pk}(b) = Enc_{pk}(a + b)$
 - $E(m_1)\cdot E(m_2)
 = (g^{m_1} r_1^{n}) (g^{m_2} r_2^{n})
 = g^{m_1 + m_2} \cdot (r_1 r_2)^{n} \bmod n^{2}$
-- 
 
 
 ### ECDSA TSS 만드는 법
