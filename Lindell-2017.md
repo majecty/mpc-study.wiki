@@ -61,12 +61,14 @@ $Enc_{pk}(a) \cdot Enc_{pk}(b) = Enc_{pk}(a + b)$
 
 대충 평문 m, 랜덤 r로, 암호 c를 만들 때 $c = g^m \cdot r^n \pmod{n^2}$
 
+- 나중에 복호화할 사람이 n, g을 정함
+- 나중에 임의의 r에 대해서 $(r^n)^{\lambda} = 1 \pmod{n^2}$ 를 통해서 r을 없앰.
 - $E(m_1) = g^{m_1} \cdot r_1^{n}$
 - $E(m_2) = g^{m_2} \cdot r_2^{n}$
 - $E(m_1)\cdot E(m_2)
 = (g^{m_1} r_1^{n}) (g^{m_2} r_2^{n})
 = g^{m_1 + m_2} \cdot (r_1 r_2)^{n} \bmod n^{2}$
-
+- 
 
 
 ### ECDSA TSS 만드는 법
