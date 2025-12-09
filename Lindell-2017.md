@@ -50,3 +50,7 @@ TSS 만드는 법:
     $k_1'$ 를 구하기 어려움
 
 TSS 만드는 법
+
+1. $x = x_1 \cdot x_2 mod q$
+2. $k = k_1 \cdot k_2 mod q$
+
