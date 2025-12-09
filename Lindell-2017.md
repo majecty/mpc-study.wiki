@@ -50,6 +50,6 @@ TSS 만드는 법:
 
 TSS 만드는 법
 
-1. $x = x_1 \cdot x_2 mod q$
-2. $k = k_1 \cdot k_2 mod q$
+1. $x = x_1 \cdot x_2 \pmod{q}$
+2. $k = k_1 \cdot k_2 \pmod{q}$
 
