@@ -59,6 +59,8 @@ TSS 만드는 법:
 덧셈이 가능한 homomorphic encryption
 $Enc_{pk}(a) \cdot Enc_{pk}(b) = Enc_{pk}(a + b)$
 
+대충 평문 m, 랜덤 r로, 암호 c를 만들 때 $c = g^m \cdot r^n \pmod{n^2}$
+
 
 ### ECDSA TSS 만드는 법
 
