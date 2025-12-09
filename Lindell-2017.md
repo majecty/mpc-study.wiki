@@ -12,12 +12,12 @@ https://www.youtube.com/watch?v=pwc_Ork-1aA
 ### EC-Schnorr Signing
 
 1. Choose a random
-   $k \leftarrow \mathbb{Z}_q $
+   $k \leftarrow \mathbb{Z}_q$
 2. Compute
    $R = k \cdot G$
 3. Compute
    $e = H(m \parallel R)$
 4. Compute
-   $ s = k - x \cdot e \pmod{q} $
+   $s = k - x \cdot e \pmod{q}$
 5. Output
-   $ (s, e) $
+   $(s, e)$
