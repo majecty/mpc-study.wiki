@@ -52,4 +52,5 @@ TSS 만드는 법
 
 1. $x = x_1 \cdot x_2 \pmod{q}$
 2. $k = k_1 \cdot k_2 \pmod{q}$
+3. Diffie Hellman 으로 $R = k_1 \cdot k_2 \cdot G$에 대해서 서로 정보 공유.
 
