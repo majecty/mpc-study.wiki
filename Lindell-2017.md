@@ -61,6 +61,13 @@ $Enc_{pk}(a) \cdot Enc_{pk}(b) = Enc_{pk}(a + b)$
 
 대충 평문 m, 랜덤 r로, 암호 c를 만들 때 $c = g^m \cdot r^n \pmod{n^2}$
 
+- $E(m_1) = g^{m_1} \cdot r_1^{n}$
+- $E(m_2) = g^{m_2} \cdot r_2^{n}$
+- $E(m_1)\cdot E(m_2)
+= (g^{m_1} r_1^{n}) (g^{m_2} r_2^{n})
+= g^{m_1 + m_2} \cdot (r_1 r_2)^{n} \bmod n^{2}$
+
+
 
 ### ECDSA TSS 만드는 법
 
