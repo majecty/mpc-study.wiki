@@ -50,8 +50,8 @@ TSS 만드는 법:
 
 TSS 만드는 법
 
-1. $x = x_1 \cdot x_2 \pmod{q}$
+1. 키 생성: $x = x_1 \cdot x_2 \pmod{q}$ 디피 헬만 사욤.
+    1. $P_1$의 $Enc_{pk}(x_1)$ 을 $P_2$에게 보냄.
 2. $k = k_1 \cdot k_2 \pmod{q}$
 3. Diffie Hellman 으로 $R = k_1 \cdot k_2 \cdot G$에 대해서 서로 정보 공유.
-4. $P_1$이 $Enc_{pk}(x_1)$ 을 $P_2$에게 보냄.
-5. $P_2$가 $Enc_{pk}(k_2^{-1} \cdot H(m) + k_2^{-1} \cdot r \cdot x_2 \cdot x_1)$ 계산
+4. $P_2$가 $Enc_{pk}(k_2^{-1} \cdot H(m) + k_2^{-1} \cdot r \cdot x_2 \cdot x_1)$ 계산
