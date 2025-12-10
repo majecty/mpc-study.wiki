@@ -11,6 +11,7 @@ The aim is to divide a secret `S` into `n` pieces of data `S1`, `S2`, ... `Sn` (
 ## 문제 해결
 
 라그랑주 보간을 이용: $k-1$차 이하의 다항식의 $k$개의 점을 알고 있다면 임의의 점을 유추할 수 있다.
+
 Assume that the secret \(S\) can be represented as an element \(a_0\) of a finite field \(\mathrm{GF}(q)\) (where \(q\) is greater than the number \(n\) of shares being generated).
 
 Randomly choose \(k-1\) elements \(a_1, \ldots, a_{k-1}\) from \(\mathrm{GF}(q)\) and construct the polynomial:
