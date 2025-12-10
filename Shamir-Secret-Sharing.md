@@ -12,15 +12,15 @@ The aim is to divide a secret `S` into `n` pieces of data `S1`, `S2`, ... `Sn` (
 
 라그랑주 보간을 이용: $k-1$차 이하의 다항식의 $k$개의 점을 알고 있다면 임의의 점을 유추할 수 있다.
 
-Assume that the secret \(S\) can be represented as an element \(a_0\) of a finite field \(\mathrm{GF}(q)\) (where \(q\) is greater than the number \(n\) of shares being generated).
+Assume that the secret $S$ can be represented as an element $a_0$ of a finite field $\mathrm{GF}(q)$ (where $q$ is greater than the number $n$ of shares being generated).
 
-Randomly choose \(k-1\) elements \(a_1, \ldots, a_{k-1}\) from \(\mathrm{GF}(q)\) and construct the polynomial:
+Randomly choose $k-1$ elements $a_1, \ldots, a_{k-1}$ from $\mathrm{GF}(q)$ and construct the polynomial:
 
 $$
 f(x) = a_0 + a_1 x + a_2 x^2 + \cdots + a_{k-1} x^{k-1}
 $$
 
-Compute any \(n\) points on the curve; for instance, set \(i = 1, \ldots, n\) to obtain the points:
+Compute any $n$ points on the curve; for instance, set $i = 1, \ldots, n$ to obtain the points:
 
 $$
 (i,\, f(i))
@@ -28,7 +28,7 @@ $$
 
 Each participant is given one point (a non-zero input to the polynomial and the corresponding output value).
 
-Given any subset of \(k\) of these points, the secret coefficient \(a_0 = f(0)\) can be recovered using Lagrange interpolation:
+Given any subset of $k$ of these points, the secret coefficient $a_0 = f(0)$ can be recovered using Lagrange interpolation:
 
 $$
 a_0 = f(0) = 
@@ -38,9 +38,9 @@ y_j
 \frac{x_m}{x_m - x_j}
 $$
 
-where the list of known points is given as \(k\) pairs \((x_i, y_i)\).
+where the list of known points is given as $k$ pairs $(x_i, y_i)$.
 
-Since \(f(0)\) equals the constant term of the polynomial \(f(x)\), recovering \(f(0)\) yields the secret.
+Since $f(0)$ equals the constant term of the polynomial $f(x)$, recovering $f(0)$ yields the secret.
 
 
 ## slip-0039
