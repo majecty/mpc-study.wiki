@@ -23,7 +23,7 @@ $$
 Compute any $n$ points on the curve; for instance, set $i = 1, \ldots, n$ to obtain the points:
 
 $$
-(i,\, f(i))
+(i, f(i))
 $$
 
 Each participant is given one point (a non-zero input to the polynomial and the corresponding output value).
