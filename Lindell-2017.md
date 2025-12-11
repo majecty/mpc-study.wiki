@@ -7,7 +7,7 @@ https://www.youtube.com/watch?v=pwc_Ork-1aA
 - 기존의 ZKP 기반의 방식에 비해 100배 수준(two orders of magnitude faster) 더 빠름
 - 서명하는데 37ms 면 충분
 
-### EC-Schnorr의 TSS 는 쉽다.
+### EC-Schnorr의 2 of 2 TSS 는 쉽다.
 
 1. Choose a random
    $k \leftarrow \mathbb{Z}_q$
@@ -70,7 +70,7 @@ $Enc_{pk}(a) \cdot Enc_{pk}(b) = Enc_{pk}(a + b)$
 = g^{m_1 + m_2} \cdot (r_1 r_2)^{n} \bmod n^{2}$
 
 
-### ECDSA TSS 만드는 법
+### ECDSA 2 of 2 TSS 만드는 법
 
 1. 키 생성: $x = x_1 \cdot x_2 \pmod{q}$ 디피 헬만 사욤.
     1. $P_1$의 $Enc_{pk}(x_1)$ 을 $P_2$에게 보냄.
