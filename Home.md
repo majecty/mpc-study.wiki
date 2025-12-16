@@ -25,7 +25,7 @@ This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
   - 2 party
     - [[Lindell 2017]] - 주형 - 2명만 해서 가벼움
 - Threshold EdDSA
-  - [[고전 shnorr TSS]]
+  - [[고전 Schnorr TSS]]
   - [[FROST]] - EdDSA
 - 구현 읽기
   - zengo tss
