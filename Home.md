@@ -24,6 +24,7 @@ This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
     - [[CMP / CGGMP]] - GG18 개선 - 창영
   - 2 party
     - [[Lindell 2017]] - 주형 - 2명만 해서 가벼움
+  - [[DKLs18]] - 주형
 - Threshold EdDSA
   - [[고전 Schnorr TSS]]
   - [[FROST]] - EdDSA
