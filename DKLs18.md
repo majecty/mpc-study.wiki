@@ -78,9 +78,16 @@ OT를 구현하는 다양한 방법이 있음.
 
 ### elliptic curve 키 기반의 OT 예시
 
-1. Alice가 $a_0$, $a_1$을 생성. $A_0 = a_0 \cdot G$, $A_1 = a_1 \cdot G$
-2. Bob이 랜덤으로 $b$, $c$ 생성. b는 임의의 상수. c는 0 혹은 1. Alice에서 $B = b \cdot G + c \cdot A$ 전달.
-3. Alice는 $k_0 = H(aB)$ 와 $k_1 = H(a(B-A))$ 계산.
+1. Alice가 $a_0$, $a_1$을 생성
+    - $A_0 = a_0 \cdot G$
+    - $A_1 = a_1 \cdot G$
+2. Bob이 랜덤으로 $b$, $c$ 생성. Alice에게 $B$ 전달.
+    - b는 임의의 상수.
+    - c는 0 혹은 1.
+    - $B = b \cdot G + c \cdot A$
+3. Alice는 $k_0$ 와 $k_1$ 계산.
+    - $k_0 = H(aB)$ 
+    - $k_1 = H(a(B-A))$
 4. Bob은 $k_R = H(bA)$ 계산
 5. Alice는 $E_0 = Enc_{k_0}(M_0)$과 $E_1 = Enc_{k_1}(M_1)$를 생성
 6. Alice는 $E_0$과 $E_1$을 Bob에게 전달.
