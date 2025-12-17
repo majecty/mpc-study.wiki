@@ -38,7 +38,7 @@ $\alpha_1 \cdot \alpha_2 = \beta_1 + \beta_2$
 OT를 구현하는 다양한 방법이 있음.
 
 - Sender: $m_0$, $m_1$ 가지고 있음.
-- receiver: $x = 0 \. or \. x = 1$
+- receiver: $x = 0 \quad or \quad x = 1$
 - 결과:
     - 수신자는 $m_x$ 를 얻음.
     - 수신자는 $m_{1-x}$ 에 대해 알지 못함.
@@ -56,7 +56,7 @@ OT를 구현하는 다양한 방법이 있음.
 - $P_2$가 $m_x$를 고름
 - $\beta_1 = -r$
 - $\beta_2 = m_x$
-- $\beta_1 + \beta_2 = 0  \. or \. \delta$
+- $\beta_1 + \beta_2 = 0  \quad or \quad \delta$
 
 ### cOT로 어떻게 곱셈을 하는가
 
