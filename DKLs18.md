@@ -50,14 +50,16 @@ OT를 구현하는 다양한 방법이 있음.
 - $m_x = m_0 + (x \cdot \delta)$ 
 - 연산 최적화를 위한 제약사항
 
+### cOT로 어떻게 곱셈을 하는가
 
+![](https://images.ctfassets.net/sygt3q11s4a9/6W17Ja5iiJZ3iwC0tRjdp8/09c8074690e585a99f3260fea60e95c9/0_4WTkB9SHEuDg_aCM?fm=avif&w=1000&h=1000&q=65)
 
 
 cOT(Correlated OT)에서 Receiver(Alice)가 선택 비트($c \in \{0, 1\}$)를 사용하여 Sender(Bob)가 보낸 두 메시지 중 하나만 정확히 복호화하고, 나머지 하나는 절대 알 수 없게 만드는 과정은 **수학적인 "키 교환" 트릭**에 있습니다.
 
 단순한 `if` 문이 아니라, **"선택 비트 값에 따라 생성되는 암호화 키가 달라지는 원리"**입니다.
 
-가장 직관적인 **Simplest OT** (Diffie-Hellman 기반) 프로토콜을 예로 들어, 비트 단위(수학적)로 어떻게 동작하는지 단계별로 뜯어보겠습니다.
+가장 직관적인 **Simplest OT** (Diffie-Hellman 기반) 프로토콜을 예로 들어, 비트 단위(수학적)로 어떻게 동작ㅍ하는지 단계별로 뜯어보겠습니다.
 
 ---
 
