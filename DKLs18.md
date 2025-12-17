@@ -1,10 +1,9 @@
 https://www.coinbase.com/blog/fast-secure-2-of-2-ecdsa-using-dkls18
 
-- 지금까지 봤던 threadhold ecdsa는 다들 Addictive Homomorphic Encryptio(Paillier) 을 사용. DKLS는 Inverse Multiplication via OT 를 사용.
+- 지금까지 봤던 threadhold ecdsa(Lindell 17, GG18)는 다들 Addictive Homomorphic Encryptio(Paillier) 을 사용. DKLS는 Inverse Multiplication via OT 를 사용.
 - Paillier 에 비해서 연산이 빠르고 대역폭을 많이 씀.
 
 ### ECDSA Recap
-
 
 1. Choose a random
    $k \leftarrow \mathbb{Z}_q$
@@ -16,3 +15,15 @@ https://www.coinbase.com/blog/fast-secure-2-of-2-ecdsa-using-dkls18
    $s = k^{-1} \cdot (H(m) + r \cdot x) \pmod{q}$
 5. Output
    $(r, s)$
+
+### 쓸 수 있는 도구
+
+$\alpha_1$과 $\alpha_2$를 알고 있을 때, 랜덤한 $\beta_1$과 $\beta_2$를 구하자.
+$\alpha_1 \cdot \alpha_2 = \beta_1 + \beta_2$ 
+
+### 핵심 아이디어
+
+- $k = k_1 \cdot k_2$
+- $x = x_1 \cdot x_2$
+- $s = k^{-1} \cdot (H(m) + r \cdot x) \pmod{q}$
+- $
