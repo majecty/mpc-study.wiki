@@ -18,7 +18,8 @@ https://www.coinbase.com/blog/fast-secure-2-of-2-ecdsa-using-dkls18
 
 ### 쓸 수 있는 도구
 
-$\alpha_1$과 $\alpha_2$를 알고 있을 때, 랜덤한 $\beta_1$과 $\beta_2$를 구하자.
+$\alpha_1$과 $\alpha_2$를 알고 있을 때, 랜덤한 $\beta_1$과 $\beta_2$를 구할 수 있다.
+
 $\alpha_1 \cdot \alpha_2 = \beta_1 + \beta_2$ 
 
 ### 핵심 아이디어
