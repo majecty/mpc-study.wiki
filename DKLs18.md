@@ -1,7 +1,7 @@
-https://eprint.iacr.org/2018/499
-https://www.coinbase.com/blog/fast-secure-2-of-2-ecdsa-using-dkls18
-https://dkls.info/
-https://www.youtube.com/watch?t=2160&v=-d0Ny7NAG-w&feature=youtu.be
+- https://eprint.iacr.org/2018/499
+- https://www.coinbase.com/blog/fast-secure-2-of-2-ecdsa-using-dkls18
+- https://dkls.info/
+- https://www.youtube.com/watch?t=2160&v=-d0Ny7NAG-w&feature=youtu.be
 
 - 지금까지 봤던 threadhold ecdsa(Lindell 17, GG18)는 다들 Addictive Homomorphic Encryptio(Paillier) 을 사용. DKLS는 Inverse Multiplication via OT 를 사용.
 - Paillier 에 비해서 연산이 빠르고 대역폭을 많이 씀.
@@ -30,4 +30,4 @@ $\alpha_1 \cdot \alpha_2 = \beta_1 + \beta_2$
 - $k = k_1 \cdot k_2$
 - $x = x_1 \cdot x_2$
 - $s = k^{-1} \cdot (H(m) + r \cdot x) \pmod{q}$
-- $k = k_1 \cdot k_2 = 
+- $s = H(m) \cdot (\frac{1}{k_1} \cdot k_2^{-1}) + r \cdot (x_1)) \pmod{q}$
