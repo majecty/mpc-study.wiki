@@ -69,9 +69,21 @@ OT를 구현하는 다양한 방법이 있음.
 - $\beta_A1 + \beta_{B1} = (i_A \cdot 2) \cdot i_{B1}$ 
 - 모든 $\beta_A$와 모든 $\beta_B$를 더하면 $i_A \cdot i_B$
 
+### 중간 상황 정리.
 
-### public 키 기반의 OT 예시
+1. 임의의 비밀정보의 곱셈을 둘이서 안전하게 할 수 있으면 ECDSA TSS 가능
+2. 임의의 비밀정보 곱셈을 하려면 cOT를 할 수 있어야함.
+3. cOT 예시를 하나 이해해보자.
+
+
+### elliptic curve 키 기반의 OT 예시
 
 1. Alice가 $a_0$, $a_1$을 생성. $A_0 = a_0 \cdot G$, $A_1 = a_1 \cdot G$
-2. Bob이 랜덤으로 $b$ 생성. 
+2. Bob이 랜덤으로 $b$, $c$ 생성. b는 임의의 상수. c는 0 혹은 1. Alice에서 $B = b \cdot G + c \cdot A$ 전달.
+3. Alice는 $k_0 = H(aB)$ 와 $k_1 = H(a(B-A))$ 계산.
+4. Bob은 $k_R = H(bA)$ 계산
+5. Alice는 $E_0 = Enc_{k_0}(M_0)$과 $E_1 = Enc_{k_1}(M_1)$를 생성
+6. Alice는 $E_0$과 $E_1$을 Bob에게 전달.
+7. Bob은 $M_c = Dec_{k_R}(E_c)$를 복호화
+8. 정리: Alice는 $M_0$과 $M_1$을 생성. Bob은 그 중 $M_c$하나만 알게됨. Alice는 둘 중 Bob이 뭘 가졌는지는 모름.
 
