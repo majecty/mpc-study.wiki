@@ -35,7 +35,7 @@ $\alpha_1 \cdot \alpha_2 = \beta_1 + \beta_2$
 
 ### Oblivious Transfer(OT)
 
-- Sender: $m_0$,$m_1$ 가지고 있음.
+- Sender: $m_0$, $m_1$ 가지고 있음.
 - receiver: $x = 0 or x = 1$
 - 결과:
     - 수신자는 $m_x$ 를 얻음.
