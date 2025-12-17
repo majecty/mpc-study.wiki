@@ -30,4 +30,4 @@ $\alpha_1 \cdot \alpha_2 = \beta_1 + \beta_2$
 - $k = k_1 \cdot k_2$
 - $x = x_1 \cdot x_2$
 - $s = k^{-1} \cdot (H(m) + r \cdot x) \pmod{q}$
-- $s = H(m) \cdot (\frac{1}{k_1} \cdot k_2^{-1}) + r \cdot (x_1)) \pmod{q}$
+- $s = H(m) \cdot (\frac{1}{k_1} \cdot \frac{1}{k_2}) + r \cdot (\frac{x_1}{k_1} \cdot \frac{x_2}{k_2})) \pmod{q}$
