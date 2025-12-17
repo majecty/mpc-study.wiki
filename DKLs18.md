@@ -65,7 +65,10 @@ OT를 구현하는 다양한 방법이 있음.
 ![](https://images.ctfassets.net/sygt3q11s4a9/6W17Ja5iiJZ3iwC0tRjdp8/09c8074690e585a99f3260fea60e95c9/0_4WTkB9SHEuDg_aCM?fm=avif&w=1000&h=1000&q=65)
 
 - bit 수 만큼의 cOT를 진행.
-- 
+- $\beta_A0 + \beta_B0 = i_A \cdot i_B0$ 
+- $\beta_A1 + \beta_B1 = (i_A \cdot 2) \cdot i_B1$ 
+- 모든 $\beta_A$와 모든 $\beta_B$를 더하면 $i_A \cdot i_B$
+
 
 ### public 키 기반의 OT 예시
 
