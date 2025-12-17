@@ -33,6 +33,21 @@ $\alpha_1 \cdot \alpha_2 = \beta_1 + \beta_2$
 - $s = H(m) \cdot (\frac{1}{k_1} \cdot \frac{1}{k_2}) + r \cdot (\frac{x_1}{k_1} \cdot \frac{x_2}{k_2}) \pmod{q}$
 
 
+### Oblivious Transfer(OT)
+
+- Sender: $m_0$,$m_1$ 가지고 있음.
+- receiver: $x = 0 or x = 1$
+- 결과:
+    - 수신자는 $m_x$ 를 얻음.
+    - 수신자는 $m_{1-x}$ 에 대해 ㅇ지 못함.
+    - 송신자는 수신자가 $m_0$과 $m_1$ 중 무얼 선택했는지 알 수 없음.
+
+
+
+### cOT(Correlated OT)
+
+
+
 
 
 cOT(Correlated OT)에서 Receiver(Alice)가 선택 비트($c \in \{0, 1\}$)를 사용하여 Sender(Bob)가 보낸 두 메시지 중 하나만 정확히 복호화하고, 나머지 하나는 절대 알 수 없게 만드는 과정은 **수학적인 "키 교환" 트릭**에 있습니다.
