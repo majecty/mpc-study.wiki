@@ -1,3 +1,4 @@
+https://eprint.iacr.org/2018/499
 https://www.coinbase.com/blog/fast-secure-2-of-2-ecdsa-using-dkls18
 https://dkls.info/
 https://www.youtube.com/watch?t=2160&v=-d0Ny7NAG-w&feature=youtu.be
