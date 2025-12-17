@@ -89,8 +89,13 @@ OT를 구현하는 다양한 방법이 있음.
     - $k_0 = H(aB)$ 
     - $k_1 = H(a(B-A))$
 4. Bob은 $k_R = H(bA)$ 계산
-5. Alice는 $E_0 = Enc_{k_0}(M_0)$과 $E_1 = Enc_{k_1}(M_1)$를 생성
-6. Alice는 $E_0$과 $E_1$을 Bob에게 전달.
-7. Bob은 $M_c = Dec_{k_R}(E_c)$를 복호화
-8. 정리: Alice는 $M_0$과 $M_1$을 생성. Bob은 그 중 $M_c$하나만 알게됨. Alice는 둘 중 Bob이 뭘 가졌는지는 모름.
+5. Alice는 $E_0$과 $E_1$를 생성하여 Bob에게 전달.
+    - $E_0 = Enc_{k_0}(M_0)$
+    - $E_1 = Enc_{k_1}(M_1)$
+7. Bob은 $M_c$를 복호화
+    - $M_c = Dec_{k_R}(E_c)$
+8. 정리:
+    - Alice는 $M_0$과 $M_1$을 생성.
+    - Bob은 그 중 $M_c$하나만 알게됨.
+    - Alice는 둘 중 Bob이 뭘 가졌는지는 모름.
 
