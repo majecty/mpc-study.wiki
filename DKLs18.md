@@ -41,7 +41,7 @@ OT를 구현하는 다양한 방법이 있음.
 - receiver: $x = 0 or x = 1$
 - 결과:
     - 수신자는 $m_x$ 를 얻음.
-    - 수신자는 $m_{1-x}$ 에 대해 ㅇ지 못함.
+    - 수신자는 $m_{1-x}$ 에 대해 알지 못함.
     - 송신자는 수신자가 $m_0$과 $m_1$ 중 무얼 선택했는지 알 수 없음.
 
 ### cOT(Correlated OT)
@@ -49,7 +49,22 @@ OT를 구현하는 다양한 방법이 있음.
 - $m_0$ 과 $m_1$의 차이가 글로벌하게 $\delta$ 로 정해짐.
 - $m_x = m_0 + (x \cdot \delta)$ 
 
+요걸 살짝 변형
+
+- $P_1$이 random r을 생성
+- $P_1$이 $m_0 = r$, $m_1 = r + \delta$ 생성
+- $P_2$가 $m_x$를 고름
+- $\beta_1 = -r$
+- $\beta_2 = m_x$
+- $\beta_1 + \beta_2 = 0 or \delta$
 
 ### cOT로 어떻게 곱셈을 하는가
 
 ![](https://images.ctfassets.net/sygt3q11s4a9/6W17Ja5iiJZ3iwC0tRjdp8/09c8074690e585a99f3260fea60e95c9/0_4WTkB9SHEuDg_aCM?fm=avif&w=1000&h=1000&q=65)
+
+
+### public 키 기반의 OT 예시
+
+1. Alice가 $a_0$, $a_1$을 생성. $A_0 = a_0 \cdot G$, $A_1 = a_1 \cdot G$
+2. Bob이 랜덤으로 $b$ 생성. 
+
