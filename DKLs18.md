@@ -35,6 +35,8 @@ $\alpha_1 \cdot \alpha_2 = \beta_1 + \beta_2$
 
 ### Oblivious Transfer(OT)
 
+OT를 구현하는 다양한 방법이 있음.
+
 - Sender: $m_0$, $m_1$ 가지고 있음.
 - receiver: $x = 0 or x = 1$
 - 결과:
@@ -42,10 +44,10 @@ $\alpha_1 \cdot \alpha_2 = \beta_1 + \beta_2$
     - 수신자는 $m_{1-x}$ 에 대해 ㅇ지 못함.
     - 송신자는 수신자가 $m_0$과 $m_1$ 중 무얼 선택했는지 알 수 없음.
 
-
-
 ### cOT(Correlated OT)
 
+- $m_0$ 과 $m_1$의 차이가 글로벌하게 $\delta$ 로 정해짐.
+- $m_x = m_0 + (x \cdot \delta)$ 
 
 
 
