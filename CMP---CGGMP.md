@@ -33,6 +33,8 @@ $s = k^{-1}(z + rd) (mod\ n)$
 - $m = H(msg)$
 - $ρ = R_x$
 - $σ_i = k_i m + ρ χ_i (mod\ q)$
-- $s = \Sigma_i σ_i (mod\ q) = \Sigma_i(k_i m  + ρ \chi_i) = \Sigma_i k_i m + ρkx$ 
+- $s = \Sigma_i σ_i (mod\ q) = \Sigma_i(k_i m  + ρ \chi_i) = k m + ρkx$
+
+- https://songohan.org/article/273208ba-59a0-4f1e-ac7c-b225bb72084a
 
 이 때 최종 서명은 $(ρ, s)$
